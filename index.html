@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Rose Picking</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; }
+        #roseContainer { margin: 20px; position: relative; }
+        .rose { width: 100px; cursor: pointer; }
+        .message { margin-top: 20px; font-size: 24px; color: green; }
+    </style>
+</head>
+<body>
+    <h1>Pick a Rose!</h1>
+    <div id="roseContainer">
+        <img class="rose" src="https://via.placeholder.com/100?text=Rose1" alt="Rose 1" onclick="pickRose('Rose 1')">
+        <img class="rose" src="https://via.placeholder.com/100?text=Rose2" alt="Rose 2" onclick="pickRose('Rose 2')">
+        <img class="rose" src="https://via.placeholder.com/100?text=Rose3" alt="Rose 3" onclick="pickRose('Rose 3')">
+    </div>
+    <div class="message" id="message"></div>
+
+    <script>
+        function pickRose(rose) {
+            document.getElementById('message').innerText = 'You picked ' + rose + '! 🌹';
+        }
+    </script>
+</body>
+</html>
